@@ -56,8 +56,8 @@ Prefer the terminal? `.venv\Scripts\python sync.py` (Windows) or `.venv/bin/pyth
 | 02 | [`lab02_returns_icl`](lab02_returns_icl/) | TBD | Available |
 | 03 A | [`lab03a_inbox_to_appointment`](lab03a_inbox_to_appointment/) | TBD | Available |
 | 03 B | [`lab03b_ask_the_manual`](lab03b_ask_the_manual/) | TBD | Available |
-| 04 | | TBD | Coming soon |
-| 05 | | TBD | Coming soon |
+| 04 | [`lab04_service_quality_judge`](lab04_service_quality_judge/) | TBD | Available |
+| 05 | [`lab05_tripwise_panel`](lab05_tripwise_panel/) | TBD | Available |
 | 06 | | TBD | Coming soon |
 | 07 | | TBD | Coming soon |
 | 08 | | TBD | Coming soon |
